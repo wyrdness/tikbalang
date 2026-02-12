@@ -1,0 +1,364 @@
+{
+  "category": "ENTITY_SPIRIT",
+
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-01-14",
+    "repository": "https://github.com/wyrdness/tikbalang",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+
+  "phenomenon": {
+    "id": "tikbalang",
+    "name": "Tikbalang",
+    "aliases": [
+      {
+        "name": "Tigbalang",
+        "language": "Filipino",
+        "region": "Philippines",
+        "meaning": "Variant spelling"
+      },
+      {
+        "name": "Tigbalan",
+        "language": "Filipino",
+        "region": "Philippines",
+        "meaning": "Regional variant"
+      }
+    ],
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Shapeshifter",
+    "tags": [
+      "shapeshifter",
+      "spirit",
+      "filipino",
+      "nature-spirit",
+      "trickster",
+      "humanoid",
+      "horse-headed"
+    ],
+    "status": "active",
+    "description": {
+      "summary": "A Filipino creature with a humanoid body and horse's head and limbs, standing 7-9 feet tall. Known for leading travelers astray in mountains and forests, it is a trickster spirit that can be tamed by plucking three golden hairs from its mane.",
+      "full": "The Tikbalang is a prominent creature in Filipino folklore, depicted as a tall humanoid with the head and hooves of a horse. Standing between 7-9 feet tall, this powerful being inhabits mountains, forests, and areas near rivers. Known primarily as a trickster, the Tikbalang leads travelers astray, causing them to walk in circles and become hopelessly lost in familiar territory. The creature possesses formidable powers including shape-shifting, creating illusions, superhuman speed and strength. Despite its mischievous nature, the Tikbalang can be friendly if treated with respect. According to folklore, one can tame a Tikbalang by plucking three golden hairs from its mane during a wild ride, after which the creature must serve the person. In Filipino culture, sudden rain while the sun is shining is attributed to a Tikbalang getting married. The traditional remedy for those lost by Tikbalang magic is to wear one's shirt inside-out, which breaks the spell."
+    },
+    "etymology": {
+      "origin": "Possibly from pre-colonial Filipino languages, etymology uncertain. May have Spanish colonial influences (horse imagery introduced by Spanish)",
+      "meaning": "Uncertain, possibly related to 'tigbas' (to cut) or indigenous terms",
+      "first_use": "Pre-colonial oral traditions, documented during Spanish colonial period"
+    }
+  },
+
+  "classification": {
+    "taxonomy": {
+      "category": "ENTITY_SPIRIT",
+      "type": "Shapeshifter",
+      "subtype": "Nature Spirit",
+      "variant": "Filipino"
+    },
+    "related_phenomena": [
+      {
+        "id": "kapre",
+        "name": "Kapre",
+        "relationship": "related",
+        "description": "Another Filipino tree/nature spirit, both are nature guardians"
+      },
+      {
+        "id": "centaur",
+        "name": "Centaur",
+        "relationship": "superficial_similarity",
+        "description": "Greek mythological creature, horse-human hybrid but different configuration"
+      }
+    ]
+  },
+
+  "characteristics": {
+    "physical": {
+      "height": {
+        "min": 2.1,
+        "max": 2.7,
+        "unit": "meters",
+        "confidence": "folklore"
+      },
+      "features": [
+        {
+          "feature": "Horse head",
+          "description": "Full equine head with mane",
+          "frequency": "always"
+        },
+        {
+          "feature": "Human body",
+          "description": "Tall, muscular humanoid torso and arms",
+          "frequency": "always"
+        },
+        {
+          "feature": "Horse legs and hooves",
+          "description": "Lower body with horse legs, ending in hooves",
+          "frequency": "always"
+        },
+        {
+          "feature": "Mane",
+          "description": "Long mane with three golden hairs hidden within",
+          "frequency": "always"
+        },
+        {
+          "feature": "Tall stature",
+          "description": "Stands 7-9 feet tall, imposing presence",
+          "frequency": "always"
+        }
+      ],
+      "morphology": "Humanoid body with horse's head, mane, and legs. Muscular build, very tall. Distinct from centaur - human torso with horse head rather than human head on horse body."
+    },
+    "abilities": [
+      {
+        "ability": "Illusion creation",
+        "description": "Creates illusions that cause travelers to become lost and walk in circles",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Shape-shifting",
+        "description": "Can change form, though details vary by account",
+        "frequency": "occasional",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Superhuman speed",
+        "description": "Extremely fast movement",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Superhuman strength",
+        "description": "Immense physical power",
+        "frequency": "common",
+        "evidence_level": "folklore"
+      },
+      {
+        "ability": "Weather association",
+        "description": "Rain during sunshine attributed to Tikbalang wedding",
+        "frequency": "cultural_belief",
+        "evidence_level": "folklore"
+      }
+    ],
+    "behavior": {
+      "activity_period": "variable",
+      "disposition": "trickster",
+      "social_structure": "solitary or small groups",
+      "habitat_preference": [
+        "mountains",
+        "forests",
+        "near rivers",
+        "bamboo groves"
+      ],
+      "diet": "Unknown/not specified in folklore",
+      "patterns": [
+        "Leads travelers astray",
+        "Creates illusions of familiar paths",
+        "Causes people to walk in circles",
+        "Can be friendly if respected",
+        "Territorial about habitat",
+        "Tests those who enter its domain"
+      ]
+    }
+  },
+
+  "distribution": {
+    "range": {
+      "description": "Throughout the Philippines, particularly in mountainous and forested regions. Strong presence in Luzon folklore.",
+      "continents": ["Asia"],
+      "countries": ["Philippines"],
+      "regions": [
+        "Luzon",
+        "Visayas",
+        "Mindanao",
+        "Mountain provinces",
+        "Forested areas"
+      ]
+    },
+    "temporal": {
+      "first_recorded": {
+        "date": "Pre-colonial",
+        "circa": true,
+        "source": "Traditional Filipino folklore, predates Spanish colonization"
+      },
+      "peak_activity_periods": [
+        {
+          "period": "Traditional era",
+          "description": "Strong presence in pre-colonial and colonial Filipino culture"
+        },
+        {
+          "period": "Modern folklore",
+          "description": "Continues as active part of Filipino folk tradition"
+        }
+      ]
+    }
+  },
+
+  "history": {
+    "origins": {
+      "cultural_roots": "Pre-colonial Filipino mythology with possible influences from Spanish colonial introduction of horses. May represent indigenous nature spirits adapted with new imagery.",
+      "earliest_accounts": "Oral traditions predating Spanish contact, though horse imagery suggests colonial influence or adaptation.",
+      "folklore_connections": "Part of broader Filipino nature spirit traditions, related to other environmental guardians and trickster beings."
+    },
+    "timeline": [
+      {
+        "date": "Pre-colonial",
+        "event": "Possible origins in indigenous traditions",
+        "significance": "Nature spirit traditions predate Spanish contact",
+        "source": "Oral traditions"
+      },
+      {
+        "date": "1521-1898",
+        "event": "Spanish colonial period",
+        "significance": "Horse imagery possibly incorporated, folklore documented",
+        "source": "Colonial records"
+      },
+      {
+        "date": "20th century",
+        "event": "Modern documentation and study",
+        "significance": "Folklore collected by Filipino scholars",
+        "source": "Anthropological studies"
+      },
+      {
+        "date": "Present",
+        "event": "Popular culture presence",
+        "significance": "Featured in Filipino media, continues in folk belief",
+        "source": "Contemporary culture"
+      }
+    ],
+    "modern_era": "The Tikbalang remains an important figure in Filipino folklore, appearing in literature, film, television, and continuing as part of rural folk beliefs about getting lost in nature."
+  },
+
+  "cultural": {
+    "folklore": {
+      "traditions": [
+        "Saying 'tabi tabi po' (excuse me) when entering wilderness",
+        "Wearing shirt inside-out to break Tikbalang spell",
+        "Taming ritual with three golden hairs",
+        "Sunshower as Tikbalang wedding"
+      ],
+      "stories": [
+        "Tales of travelers led astray",
+        "Stories of successful taming",
+        "Encounters in mountains and forests",
+        "Tikbalang marriages and offspring"
+      ],
+      "beliefs": "Respected and feared as guardian of wild places. Many rural Filipinos take precautions when entering forests."
+    },
+    "indigenous": {
+      "cultures": [
+        "Various Filipino ethnic groups",
+        "Tagalog peoples",
+        "Mountain communities"
+      ],
+      "significance": "Represents the power and mystery of nature, teaches respect for wild places and caution when traveling in unfamiliar territory.",
+      "sensitivity_note": "This is part of living Filipino cultural heritage. Approach with respect for indigenous and folk traditions.",
+      "respect_guidelines": "Recognize as active cultural tradition, not superstition. Respect Filipino perspectives on nature spirits."
+    },
+    "popular_culture": {
+      "literature": [
+        "\"Creatures of Philippine Lower Mythology\" by Maximo Ramos",
+        "Filipino fantasy novels and comics",
+        "Children's books featuring Filipino folklore"
+      ],
+      "film_tv": [
+        "\"Tikbalang\" (various Filipino films)",
+        "\"Wansapanataym\" TV series episodes",
+        "\"Encantadia\" fantasy series references",
+        "Various Filipino fantasy shows"
+      ],
+      "games": [
+        "Filipino indie games featuring local folklore",
+        "Mobile games with Filipino mythology"
+      ],
+      "other": [
+        "Subject of Filipino art and illustration",
+        "Popular in Filipino comics (komiks)",
+        "Cultural education programs"
+      ]
+    }
+  },
+
+  "encounter_protocols": {
+    "preventive": [
+      {
+        "method": "Say 'tabi tabi po'",
+        "description": "Traditional respectful greeting when entering wild areas (excuse me, please step aside)",
+        "effectiveness": "traditional"
+      },
+      {
+        "method": "Show respect",
+        "description": "Treat the wilderness and its spirits with respect",
+        "effectiveness": "traditional"
+      },
+      {
+        "method": "Avoid antagonizing",
+        "description": "Do not challenge or mock the Tikbalang",
+        "effectiveness": "traditional"
+      }
+    ],
+    "if_lost": [
+      {
+        "method": "Wear shirt inside-out",
+        "description": "Turn clothing inside-out to break the illusion spell",
+        "effectiveness": "traditional"
+      },
+      {
+        "method": "Stay calm",
+        "description": "Panic makes it harder to recognize the trick",
+        "effectiveness": "practical"
+      },
+      {
+        "method": "Retrace steps carefully",
+        "description": "Look for markers, don't trust familiar-looking paths",
+        "effectiveness": "practical"
+      }
+    ],
+    "taming": [
+      {
+        "method": "Ride and pluck golden hairs",
+        "description": "Mount the Tikbalang, endure bucking, pluck three golden hairs from mane - grants control",
+        "effectiveness": "folklore",
+        "difficulty": "extreme"
+      }
+    ]
+  },
+
+  "sources": [
+    {
+      "id": "ramos-1971",
+      "type": "book",
+      "title": "Creatures of Philippine Lower Mythology",
+      "authors": ["Maximo D. Ramos"],
+      "publication": "University of the Philippines Press",
+      "date": "1971"
+    },
+    {
+      "id": "eugenio-2007",
+      "type": "book",
+      "title": "Philippine Folk Literature: An Anthology",
+      "authors": ["Damiana L. Eugenio"],
+      "publication": "University of the Philippines Press",
+      "date": "2007"
+    },
+    {
+      "id": "jocano-1969",
+      "type": "book",
+      "title": "The Philippines at the Spanish Contact",
+      "authors": ["F. Landa Jocano"],
+      "publication": "MCS Enterprises",
+      "date": "1969"
+    }
+  ]
+}
