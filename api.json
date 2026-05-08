@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/tikbalang",
     "maintainers": [
       {
@@ -16,72 +16,135 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "tikbalang",
     "name": "Tikbalang",
-    "aliases": [],
-    "category": "ENTITY_SPIRIT",
-    "subcategory": "Nature Spirit",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Tigbalang", "language": "Tagalog", "region": "Philippines" },
+      { "name": "Tigbalan", "language": "Tagalog", "region": "Philippines" },
+      { "name": "Tikbalan", "language": "Tagalog", "region": "Philippines" },
+      { "name": "Tigbolan", "language": "Visayan", "region": "Visayas (Philippines)" },
+      { "name": "Werehorse", "language": "English", "region": "Translation in colonial sources" },
+      { "name": "Multo / bibit", "language": "Spanish-era Tagalog", "region": "Philippines", "meaning": "Earlier Spanish colonial terms ('ghost', 'spirit') used for the same forest phantom" }
     ],
-    "status": "documented",
+    "category": "ENTITY_SPIRIT",
+    "subcategory": "Forest spirit / nature being",
+    "tags": [
+      "philippine-folklore",
+      "trickster",
+      "humanoid-equine",
+      "forest-spirit",
+      "southeast-asia",
+      "cultural-tradition"
+    ],
+    "status": "active",
     "description": {
-      "summary": "The Tikbalang is a prominent creature in Filipino folklore, depicted as a tall humanoid with the head and hooves of a horse.",
-      "full": "The Tikbalang is a prominent creature in Filipino folklore, depicted as a tall humanoid with the head and hooves of a horse. Standing between 7-9 feet tall, this powerful being inhabits mountains, forests, and areas near rivers. Known primarily as a trickster, the Tikbalang leads travelers astray, causing them to walk in circles and become hopelessly lost in familiar territory. Despite its mischievous nature, the Tikbalang can be friendly if treated with respect. According to folklore, one can tame a Tikbalang by plucking three golden hairs from its mane during a wild ride. ⚠️ **Cultural Sensitivity**: This is part of living Filipino cultural heritage. Approach with respect for indigenous and folk traditions."
+      "summary": "A creature of Philippine folklore depicted as a tall, gaunt humanoid with the head and hooves of a horse, known for leading travelers astray in remote forested or rural areas.",
+      "full": "The Tikbalang is one of the most widely recognized creatures in Philippine folklore: a tall, skeletal humanoid with a horse's head and hooves and disproportionately long limbs - in some accounts, its knees rise above its head when it squats. Found in mountains, forests, and isolated rural roads, the Tikbalang is principally a trickster spirit. It causes travelers to lose their bearings, returning them again and again to the same path no matter how far they walk. Pre-Hispanic accounts describe it as a forest phantom unrelated to horses (which were introduced to the Philippines by the Spanish); the equine description appears to enter written record after the conquest, first elaborated in Juan José Delgado's 18th-century Biblioteca Histórica Filipina. Common protective practices include wearing one's clothes inside-out and asking permission aloud (tabi-tabi po) when entering forested areas. Folk tradition holds that one can tame a Tikbalang by plucking three potent spines from its mane during a wild ride. The Tikbalang remains a living part of Philippine cultural heritage, frequently referenced in modern Filipino comics, novels, and screen media."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Tagalog tikbalang, with regional variants tigbalang/tigbalan/tikbalan/tigbolan; the etymology is debated but likely derives from older Austronesian roots predating equine imagery.",
+      "meaning": "Often glossed in English as 'demon horse' or 'werehorse'.",
+      "first_use": "Pre-Hispanic oral tradition; werehorse description first written in Juan José Delgado, Biblioteca Histórica Filipina (c. 1750)"
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "ENTITY_SPIRIT",
-      "type": "Nature Spirit",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Nature spirit",
+      "subtype": "Forest trickster",
+      "variant": "Filipino"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "kapre", "name": "Kapre", "relationship": "related", "description": "Tree-dwelling Filipino giant; sister forest spirit" },
+      { "id": "aswang", "name": "Aswang", "relationship": "related", "description": "Filipino shapeshifting being" },
+      { "id": "manananggal", "name": "Manananggal", "relationship": "related", "description": "Filipino self-segmenting vampire-being" },
+      { "id": "duende", "name": "Duende", "relationship": "related", "description": "Iberian-influenced Filipino dwarf-spirit" },
+      { "id": "centaur", "name": "Centaur", "relationship": "similar", "description": "Greek hybrid horse-human" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 2.1, "max": 2.7, "unit": "meters", "confidence": "low" },
+      "coloration": ["dark brown", "black", "ashen"],
+      "features": [
+        { "feature": "Horse head and hooves", "description": "Equine head and cloven/hoofed feet on a humanoid body", "frequency": "always" },
+        { "feature": "Disproportionately long limbs", "description": "Knees described as rising above the head when squatting", "frequency": "common" },
+        { "feature": "Mane spines", "description": "Sharp spines in the mane; three are said to be especially potent", "frequency": "common" },
+        { "feature": "Cigar in some traditions", "description": "Some local traditions describe a Tikbalang smoking a large cigar, similar to the Kapre", "frequency": "occasional" }
+      ],
+      "morphology": "Bipedal humanoid with a horse's head, hooves, and elongated limbs."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Disorientation", "description": "Causes travelers to walk in circles and become lost in familiar terrain", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Shapeshifting (regional)", "description": "Some accounts attribute partial shapeshifting; appearance can shift between full horse-headed humanoid and a more human form", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Tameable by spine-plucking", "description": "Folk tradition holds that capturing the Tikbalang during a wild ride and plucking three golden hairs/spines from its mane will bind it as a servant", "frequency": "rare", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "solitary",
+      "habitat_preference": ["mountainous forest", "tropical rainforest", "remote rural roads", "areas near rivers"],
+      "diet": "Not specified in folklore",
+      "patterns": [
+        "Active especially during transition between sun and rain ('the Tikbalang weds')",
+        "Approaches travelers walking alone after dark",
+        "Repels invocations such as 'tabi-tabi po' (excuse me, spirits) and inverted clothing"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Reported throughout the Philippine archipelago, particularly in mountainous and forested provinces of Luzon and the Visayas.",
+      "continents": ["Asia"],
+      "countries": ["Philippines"],
+      "regions": ["Luzon", "Visayas", "Sierra Madre", "Cordillera Central"]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "San Mateo, Rizal",
+        "location": {
+          "description": "Forested upland near San Mateo, Province of Rizal, Luzon",
+          "country": "Philippines",
+          "region": "Calabarzon (Region IV-A)"
+        },
+        "peak_period": "c. 1750",
+        "notes": "Setting of the alleged abduction described in Juan José Delgado's Biblioteca Histórica Filipina"
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "Pre-Hispanic",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Pre-Hispanic Filipino oral tradition, with first written werehorse description in Delgado (c. 1750)"
+      },
+      "peak_activity_periods": [
+        { "period": "Pre-Hispanic - present", "description": "Continuous tradition" },
+        { "period": "Spanish colonial", "description": "Equine imagery layered onto pre-existing forest-phantom traditions" }
+      ],
+      "seasonal_patterns": "Folk saying associates 'sun-shower' weather with a Tikbalang wedding."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Indigenous Filipino animist traditions describing forest spirits/phantoms; the equine layer is a post-conquest addition following the Spanish introduction of horses.",
+      "earliest_accounts": "Pre-Hispanic oral tradition; first major written description as a werehorse appears in Juan José Delgado, Biblioteca Histórica Filipina (c. 1750), following an alleged San Mateo abduction.",
+      "folklore_connections": "Part of the broader Filipino lower mythology alongside Aswang, Kapre, Tiyanak, Manananggal, and Duwende. Comparable to centaur-type human-horse hybrids in other mythologies."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "Pre-1565", "event": "Pre-Hispanic Tagalog and Visayan oral tradition records 'forest phantoms' (multo, bibit) inhabiting remote areas", "significance": "Pre-conquest baseline", "source": "Indigenous oral tradition" },
+      { "date": "1750", "event": "Juan José Delgado describes a werehorse encounter at San Mateo in his Biblioteca Histórica Filipina", "significance": "First written werehorse description", "source": "Delgado, J. J., Biblioteca Histórica Filipina" },
+      { "date": "1889", "event": "Filipino folklorist Isabelo de los Reyes publishes El folk-lore filipino", "significance": "Early scholarly survey of Filipino lower mythology", "source": "de los Reyes, I., El folk-lore filipino (Manila, 1889)" },
+      { "date": "1985", "event": "Damiana L. Eugenio publishes Philippine Folk Literature: An Anthology (UP Press)", "significance": "Cornerstone academic compilation", "source": "Eugenio, D. L., Philippine Folk Literature series" }
+    ],
+    "modern_era": "The Tikbalang remains a living part of Philippine culture, regularly cited in regional ghost-lore, used as a metaphor in political commentary, and appearing prominently in Filipino comics, films, and television (notably the Trese franchise)."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -92,6 +155,7 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
@@ -99,28 +163,85 @@
     "audio": [],
     "trace": []
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Forest spirit (engkanto tradition)",
+        "description": "The Tikbalang is a real engkanto-type forest being inhabiting the boundary zones between human settlement and wilderness, capable of deceiving and disorienting humans who fail to observe proper protocols.",
+        "proponents": ["Filipino folk tradition", "Isabelo de los Reyes (descriptive)"],
+        "evidence_cited": ["Continuity of oral tradition", "Reported disorientation experiences in remote forest"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Pareidolia and disorientation in unfamiliar terrain",
+        "description": "Reports reflect well-documented psychological effects: disorientation in dense forest, pareidolic recognition of horse-shaped shadows in low light, and the cultural reinforcement of expectations.",
+        "proponents": ["Folkloric/psychological interpretations"],
+        "evidence_cited": ["Known disorientation effects in trackless terrain", "Cross-cultural pattern of forest-trickster beings"]
+      },
+      {
+        "name": "Post-conquest cultural fusion",
+        "description": "The horse-headed Tikbalang is a syncretic figure produced by overlaying Spanish-introduced equine imagery on pre-existing Filipino forest-phantom beliefs.",
+        "proponents": ["Damiana L. Eugenio (descriptive)", "Colonial-era ethnographers"],
+        "evidence_cited": ["Pre-Hispanic accounts lack equine features", "Equine description first appears in Delgado, c. 1750"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Tagalog forest-spirit tradition",
+        "Visayan tigbolan tradition",
+        "Engkanto / nuno-sa-punso protocols (tabi-tabi po)"
+      ],
+      "stories": [
+        "San Mateo werehorse abduction (Delgado, c. 1750)",
+        "Three golden mane spines: taming the Tikbalang"
+      ],
+      "beliefs": "Travelers should ask permission of unseen forest beings (tabi-tabi po) and may wear clothing inside-out to break a Tikbalang's misdirection."
+    },
+    "indigenous": {
+      "cultures": ["Tagalog", "Kapampangan", "Visayan", "Bikolano"],
+      "significance": "A living cultural figure rather than a 'monster': part of Filipino moral and ecological wisdom about the boundary between human and wild space.",
+      "sensitivity_note": "The Tikbalang is part of living Filipino folk tradition and should not be reduced to a horror trope; respect for engkanto-tradition protocols is part of the lived practice in many rural communities.",
+      "respect_guidelines": "Cite Filipino folklorists (e.g. Damiana L. Eugenio, Isabelo de los Reyes) directly when discussing tradition; avoid colonial framings."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Trese (graphic novel series) - Budjette Tan and Kajo Baldisimo",
+        "The Mythology Class - Arnold Arre (1999)",
+        "Philippine Folk Literature: An Anthology - Damiana L. Eugenio (UP Press, 1985+)"
+      ],
+      "film_tv": [
+        "Trese (Netflix anime, 2021)",
+        "Mobile Suit Gundam: The Witch from Mercury - 'Tikbalang' flight system"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Frequently used in Filipino political and social commentary as a metaphor for things that lead one in circles"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Isabelo de los Reyes", "affiliation": "Independent Filipino folklorist", "contribution": "Early scholarly documentation of Filipino lower mythology in El folk-lore filipino (1889)", "period": "1880s-1930s" },
+      { "name": "Damiana L. Eugenio", "affiliation": "University of the Philippines", "contribution": "Compiler of the canonical Philippine Folk Literature anthology series", "period": "1960s-2000s" }
+    ],
+    "organizations": [
+      { "name": "University of the Philippines Folklore Studies", "url": "https://upd.edu.ph", "focus": "Filipino folklore documentation and research" }
+    ],
+    "ongoing_studies": "Active areas include media studies of the Tikbalang in Filipino comics and screen media, postcolonial readings of pre/post-Hispanic ethnography, and continuing fieldwork on rural engkanto traditions."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-tikbalang", "type": "website", "title": "Tikbalang", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Tikbalang", "accessed": "2026-05-07" },
+    { "id": "delgado-1750", "type": "book", "title": "Biblioteca Histórica Filipina (Historia general sacro-profana...)", "authors": ["Juan José Delgado"], "publication": "Manila", "date": "c. 1750" },
+    { "id": "delosreyes-1889", "type": "book", "title": "El folk-lore filipino", "authors": ["Isabelo de los Reyes"], "publication": "Manila", "date": "1889" },
+    { "id": "eugenio-1985", "type": "book", "title": "Philippine Folk Literature: An Anthology", "authors": ["Damiana L. Eugenio"], "publication": "University of the Philippines Press", "date": "1985" }
+  ]
 }
